@@ -92,6 +92,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 054 | [Motor Starter Sizing](programmes/054-motor-starter-sizing/) | Electrical / motors |
 
+| 055 | [DG Set Sizing](programmes/055-dg-sizing/) | Electrical / DG |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
