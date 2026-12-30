@@ -53,6 +53,7 @@ integration, automation, machine learning, and testing/CI.
 | 034 | [Voltage Drop](programmes/034-voltage-drop/) | Electrical / automation |
 | 035 | [Cable Size](programmes/035-cable-size/) | Electrical / automation |
 | 036 | [Power Factor](programmes/036-power-factor/) | Electrical / automation |
+| 037 | [Transformer Loading](programmes/037-transformer-loading/) | Electrical / automation |
 
 ## Roadmap (market-researched)
 
