@@ -106,6 +106,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 061 | [061 GST Invoice Generator](programmes/061-gst-invoice-generator/) | Business automation / invoice |
 
+| 062 | [062 CSV / Excel Export Merger](programmes/062-csv-merger/) | Excel automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
