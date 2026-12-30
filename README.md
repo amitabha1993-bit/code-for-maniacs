@@ -134,6 +134,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 075 | [075 Breaker Coordination Checker](programmes/075-breaker-coordination/) | Electrical / protection |
 
+| 076 | [076 Transformer Sizing](programmes/076-transformer-sizing/) | Electrical / transformer |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
