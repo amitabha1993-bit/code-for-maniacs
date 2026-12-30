@@ -32,6 +32,7 @@ integration, automation, machine learning, and testing/CI.
 | 013 | [Text Summariser](programmes/013-text-summariser/) | AI/LLM basics |
 | 014 | [Word Frequency](programmes/014-word-frequency/) | NLP basics |
 | 015 | [Sentiment Scorer](programmes/015-sentiment-scorer/) | ML basics |
+| 016 | [Linear Regression](programmes/016-linear-regression/) | Machine learning |
 
 ## Roadmap (market-researched)
 
