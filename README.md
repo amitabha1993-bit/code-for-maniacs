@@ -55,6 +55,7 @@ integration, automation, machine learning, and testing/CI.
 | 036 | [Power Factor](programmes/036-power-factor/) | Electrical / automation |
 | 037 | [Transformer Loading](programmes/037-transformer-loading/) | Electrical / automation |
 | 038 | [Battery Backup](programmes/038-battery-backup/) | Electrical / automation |
+| 039 | [Solar Panel Estimator](programmes/039-solar-panel-estimator/) | Electrical / automation |
 
 ## Roadmap (market-researched)
 
