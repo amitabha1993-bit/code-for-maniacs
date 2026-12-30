@@ -42,6 +42,7 @@ integration, automation, machine learning, and testing/CI.
 | 023 | [Expense Tracker](programmes/023-expense-tracker/) | Business automation |
 | 024 | [Weather Unit Converter](programmes/024-weather-unit-converter/) | APIs / data |
 | 025 | [Markdown Table Generator](programmes/025-markdown-table/) | Automation / docs |
+| 026 | [Currency Converter](programmes/026-currency-converter/) | Finance / automation |
 
 ## Roadmap (market-researched)
 
