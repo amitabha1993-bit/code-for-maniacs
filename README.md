@@ -64,6 +64,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 | 039 | [Solar Panel Estimator](programmes/039-solar-panel-estimator/) | Electrical / automation |
 | 040 | [BOQ Estimator](programmes/040-boq-estimator/) | Electrical / automation |
 
+| 041 | [API Router (FastAPI-style)](programmes/041-api-router/) | Backend APIs / FastAPI |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
