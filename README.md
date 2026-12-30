@@ -90,6 +90,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 053 | [Earthing Resistance Calculator](programmes/053-earthing-resistance/) | Electrical / earthing |
 
+| 054 | [Motor Starter Sizing](programmes/054-motor-starter-sizing/) | Electrical / motors |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
