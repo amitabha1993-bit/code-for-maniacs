@@ -23,6 +23,7 @@ integration, automation, machine learning, and testing/CI.
 | 004 | [Log Parser](programmes/004-log-parser/) | Automation / observability |
 | 005 | [Retry with Backoff](programmes/005-retry-backoff/) | APIs / reliability |
 | 006 | [Config Loader](programmes/006-config-loader/) | Backend / DevOps |
+| 007 | [Password Strength Checker](programmes/007-password-strength/) | Security |
 
 ## Roadmap (market-researched)
 
