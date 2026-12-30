@@ -29,6 +29,7 @@ integration, automation, machine learning, and testing/CI.
 | 010 | [Inventory Alerts](programmes/010-inventory-alerts/) | Business automation |
 | 011 | [CSV to JSON Converter](programmes/011-csv-to-json/) | Data engineering |
 | 012 | [Email Validator](programmes/012-email-validator/) | APIs / validation |
+| 013 | [Text Summariser](programmes/013-text-summariser/) | AI/LLM basics |
 
 ## Roadmap (market-researched)
 
