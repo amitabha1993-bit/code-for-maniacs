@@ -30,6 +30,7 @@ integration, automation, machine learning, and testing/CI.
 | 011 | [CSV to JSON Converter](programmes/011-csv-to-json/) | Data engineering |
 | 012 | [Email Validator](programmes/012-email-validator/) | APIs / validation |
 | 013 | [Text Summariser](programmes/013-text-summariser/) | AI/LLM basics |
+| 014 | [Word Frequency](programmes/014-word-frequency/) | NLP basics |
 
 ## Roadmap (market-researched)
 
