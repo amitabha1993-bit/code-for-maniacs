@@ -138,6 +138,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 077 | [077 Capacitor Bank Sizing](programmes/077-capacitor-bank/) | Electrical / power factor |
 
+| 078 | [078 Lightning Protection Risk](programmes/078-lightning-risk/) | Electrical / earthing |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
