@@ -39,6 +39,7 @@ integration, automation, machine learning, and testing/CI.
 | 020 | [TTL Cache](programmes/020-cache-ttl/) | Backend performance |
 | 021 | [URL Shortener](programmes/021-url-shortener/) | Backend APIs |
 | 022 | [OTP Generator](programmes/022-otp-generator/) | Security |
+| 023 | [Expense Tracker](programmes/023-expense-tracker/) | Business automation |
 
 ## Roadmap (market-researched)
 
