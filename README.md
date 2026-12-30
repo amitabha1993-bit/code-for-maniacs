@@ -126,6 +126,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 071 | [071 Inventory Reorder Planner](programmes/071-reorder-planner/) | Inventory automation |
 
+| 072 | [072 Electrical Quotation Generator](programmes/072-quotation-generator/) | Electrical / quotation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
