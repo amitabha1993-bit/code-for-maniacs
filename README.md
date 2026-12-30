@@ -56,6 +56,7 @@ integration, automation, machine learning, and testing/CI.
 | 037 | [Transformer Loading](programmes/037-transformer-loading/) | Electrical / automation |
 | 038 | [Battery Backup](programmes/038-battery-backup/) | Electrical / automation |
 | 039 | [Solar Panel Estimator](programmes/039-solar-panel-estimator/) | Electrical / automation |
+| 040 | [BOQ Estimator](programmes/040-boq-estimator/) | Electrical / automation |
 
 ## Roadmap (market-researched)
 
