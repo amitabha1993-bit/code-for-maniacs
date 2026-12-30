@@ -120,6 +120,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 068 | [068 Price Change Monitor](programmes/068-price-change-monitor/) | Price monitoring |
 
+| 069 | [069 Email List Cleaner](programmes/069-email-list-cleaner/) | Email automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
