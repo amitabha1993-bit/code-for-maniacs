@@ -114,6 +114,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 065 | [065 Invoice Field Extractor](programmes/065-invoice-field-extractor/) | Document automation / OCR text |
 
+| 066 | [066 Lead Scoring CRM](programmes/066-lead-scoring/) | Marketing automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
