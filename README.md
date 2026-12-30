@@ -27,6 +27,7 @@ integration, automation, machine learning, and testing/CI.
 | 008 | [File Dedupe by Hash](programmes/008-file-dedupe/) | Automation |
 | 009 | [Invoice Calculator](programmes/009-invoice-calculator/) | Business automation |
 | 010 | [Inventory Alerts](programmes/010-inventory-alerts/) | Business automation |
+| 011 | [CSV to JSON Converter](programmes/011-csv-to-json/) | Data engineering |
 
 ## Roadmap (market-researched)
 
