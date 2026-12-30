@@ -31,6 +31,7 @@ integration, automation, machine learning, and testing/CI.
 | 012 | [Email Validator](programmes/012-email-validator/) | APIs / validation |
 | 013 | [Text Summariser](programmes/013-text-summariser/) | AI/LLM basics |
 | 014 | [Word Frequency](programmes/014-word-frequency/) | NLP basics |
+| 015 | [Sentiment Scorer](programmes/015-sentiment-scorer/) | ML basics |
 
 ## Roadmap (market-researched)
 
