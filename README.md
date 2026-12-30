@@ -130,6 +130,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 073 | [073 Cable Schedule Generator](programmes/073-cable-schedule/) | Electrical / cable schedule |
 
+| 074 | [074 DB Schedule Generator](programmes/074-db-schedule/) | Electrical / DB schedule |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
