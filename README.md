@@ -40,6 +40,7 @@ integration, automation, machine learning, and testing/CI.
 | 021 | [URL Shortener](programmes/021-url-shortener/) | Backend APIs |
 | 022 | [OTP Generator](programmes/022-otp-generator/) | Security |
 | 023 | [Expense Tracker](programmes/023-expense-tracker/) | Business automation |
+| 024 | [Weather Unit Converter](programmes/024-weather-unit-converter/) | APIs / data |
 
 ## Roadmap (market-researched)
 
