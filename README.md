@@ -49,6 +49,7 @@ integration, automation, machine learning, and testing/CI.
 | 030 | [Loan EMI Calculator](programmes/030-loan-emi/) | Finance / automation |
 | 031 | [GST Calculator](programmes/031-gst-calculator/) | Finance / automation |
 | 032 | [Electricity Bill](programmes/032-electricity-bill/) | Electrical / automation |
+| 033 | [Ohms Law](programmes/033-ohms-law/) | Electrical / automation |
 
 ## Roadmap (market-researched)
 
