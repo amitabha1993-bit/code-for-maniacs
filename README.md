@@ -124,6 +124,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 070 | [070 Sales Report Generator](programmes/070-sales-report/) | Report automation |
 
+| 071 | [071 Inventory Reorder Planner](programmes/071-reorder-planner/) | Inventory automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
