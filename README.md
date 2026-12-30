@@ -132,6 +132,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 074 | [074 DB Schedule Generator](programmes/074-db-schedule/) | Electrical / DB schedule |
 
+| 075 | [075 Breaker Coordination Checker](programmes/075-breaker-coordination/) | Electrical / protection |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
