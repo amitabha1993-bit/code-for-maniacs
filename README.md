@@ -1,4 +1,29 @@
-# Code for Maniacs
+# Code for Maniacs 🐍
 
-Clean public agent code. Personal memory is never included.
-Set AGENT_API_KEY, LLM_API_KEY, LLM_BASE_URL, LLM_MODEL as environment variables.
+**1000 demanding Python programmes. One programme, one commit at a time.**
+
+Every programme here is chosen from market research — the Python skills
+employers actually ask for: FastAPI/async APIs, data ETL, AI/LLM
+integration, automation, machine learning, and testing/CI.
+
+## Rules of this repo
+
+- One programme per commit, always tested before publishing
+- Original code, user-friendly README with every programme
+- Beginner-friendly run instructions, no hidden steps
+- Personal data and secrets are never included
+
+## Programmes
+
+| # | Programme | Skill in demand |
+|---|-----------|-----------------|
+| 001 | [CSV ETL Cleaner](programmes/001-csv-etl-cleaner/) | Data engineering / ETL |
+
+## Roadmap (market-researched)
+
+1. Data ETL with CSV/SQL — cleaning, validation, pipelines
+2. FastAPI + Pydantic — production-ready async APIs
+3. Automation — files, reports, scheduled jobs
+4. AI/LLM integration — structured outputs, RAG basics
+5. Machine learning with scikit-learn
+6. Testing and CI for every programme
