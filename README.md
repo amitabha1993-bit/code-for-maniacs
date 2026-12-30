@@ -6,6 +6,12 @@ Every programme here is chosen from market research — the Python skills
 employers actually ask for: FastAPI/async APIs, data ETL, AI/LLM
 integration, automation, machine learning, and testing/CI.
 
+## 💸 Low-price offer
+
+Kom dam e chere dilam — setup help ₹299, small custom Python programme
+₹499, electrical calculator / BOQ tool custom version ₹999.
+Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
+
 ## Rules of this repo
 
 - One programme per commit, always tested before publishing
