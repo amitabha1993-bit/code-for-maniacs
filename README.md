@@ -84,6 +84,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 050 | [Circuit Breaker](programmes/050-circuit-breaker/) | APIs / reliability |
 
+| 051 | [SLD Load Schedule](programmes/051-sld-load-schedule/) | Electrical / SLD |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
