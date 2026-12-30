@@ -116,6 +116,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 066 | [066 Lead Scoring CRM](programmes/066-lead-scoring/) | Marketing automation |
 
+| 067 | [067 WhatsApp Follow-up Planner](programmes/067-followup-planner/) | Lead follow-up automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
