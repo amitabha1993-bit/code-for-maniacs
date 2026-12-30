@@ -22,6 +22,7 @@ integration, automation, machine learning, and testing/CI.
 | 003 | [JSON Schema Validator](programmes/003-json-schema-validator/) | APIs / validation |
 | 004 | [Log Parser](programmes/004-log-parser/) | Automation / observability |
 | 005 | [Retry with Backoff](programmes/005-retry-backoff/) | APIs / reliability |
+| 006 | [Config Loader](programmes/006-config-loader/) | Backend / DevOps |
 
 ## Roadmap (market-researched)
 
