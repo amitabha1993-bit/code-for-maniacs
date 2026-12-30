@@ -122,6 +122,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 069 | [069 Email List Cleaner](programmes/069-email-list-cleaner/) | Email automation |
 
+| 070 | [070 Sales Report Generator](programmes/070-sales-report/) | Report automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
