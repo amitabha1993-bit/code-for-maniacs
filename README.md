@@ -68,6 +68,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 042 | [Async Task Queue](programmes/042-async-task-queue/) | Async Python / automation |
 
+| 043 | [RAG Retriever (TF-IDF)](programmes/043-rag-retriever/) | AI/LLM / RAG |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
