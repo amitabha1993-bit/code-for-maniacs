@@ -20,6 +20,7 @@ integration, automation, machine learning, and testing/CI.
 | 001 | [CSV ETL Cleaner](programmes/001-csv-etl-cleaner/) | Data engineering / ETL |
 | 002 | [SQLite ETL Loader](programmes/002-sqlite-etl-loader/) | Data engineering / ETL |
 | 003 | [JSON Schema Validator](programmes/003-json-schema-validator/) | APIs / validation |
+| 004 | [Log Parser](programmes/004-log-parser/) | Automation / observability |
 
 ## Roadmap (market-researched)
 
