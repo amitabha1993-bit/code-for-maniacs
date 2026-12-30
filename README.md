@@ -48,6 +48,7 @@ integration, automation, machine learning, and testing/CI.
 | 029 | [Compound Interest](programmes/029-compound-interest/) | Finance / automation |
 | 030 | [Loan EMI Calculator](programmes/030-loan-emi/) | Finance / automation |
 | 031 | [GST Calculator](programmes/031-gst-calculator/) | Finance / automation |
+| 032 | [Electricity Bill](programmes/032-electricity-bill/) | Electrical / automation |
 
 ## Roadmap (market-researched)
 
