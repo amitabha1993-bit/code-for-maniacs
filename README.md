@@ -76,6 +76,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 046 | [Data Quality Checker](programmes/046-data-quality-checker/) | Data engineering / ETL |
 
+| 047 | [JSONL ETL Pipeline](programmes/047-jsonl-etl/) | Data engineering / ETL |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
