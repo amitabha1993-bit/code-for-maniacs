@@ -50,6 +50,7 @@ integration, automation, machine learning, and testing/CI.
 | 031 | [GST Calculator](programmes/031-gst-calculator/) | Finance / automation |
 | 032 | [Electricity Bill](programmes/032-electricity-bill/) | Electrical / automation |
 | 033 | [Ohms Law](programmes/033-ohms-law/) | Electrical / automation |
+| 034 | [Voltage Drop](programmes/034-voltage-drop/) | Electrical / automation |
 
 ## Roadmap (market-researched)
 
