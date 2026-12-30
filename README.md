@@ -52,6 +52,7 @@ integration, automation, machine learning, and testing/CI.
 | 033 | [Ohms Law](programmes/033-ohms-law/) | Electrical / automation |
 | 034 | [Voltage Drop](programmes/034-voltage-drop/) | Electrical / automation |
 | 035 | [Cable Size](programmes/035-cable-size/) | Electrical / automation |
+| 036 | [Power Factor](programmes/036-power-factor/) | Electrical / automation |
 
 ## Roadmap (market-researched)
 
