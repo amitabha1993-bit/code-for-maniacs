@@ -86,6 +86,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 051 | [SLD Load Schedule](programmes/051-sld-load-schedule/) | Electrical / SLD |
 
+| 052 | [Short Circuit Calculator](programmes/052-short-circuit-calculator/) | Electrical / protection |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
