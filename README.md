@@ -140,6 +140,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 078 | [078 Lightning Protection Risk](programmes/078-lightning-risk/) | Electrical / earthing |
 
+| 079 | [079 Energy Audit Savings](programmes/079-energy-audit/) | Electrical / energy audit |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
