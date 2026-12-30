@@ -88,6 +88,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 052 | [Short Circuit Calculator](programmes/052-short-circuit-calculator/) | Electrical / protection |
 
+| 053 | [Earthing Resistance Calculator](programmes/053-earthing-resistance/) | Electrical / earthing |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
