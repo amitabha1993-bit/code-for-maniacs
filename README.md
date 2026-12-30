@@ -70,6 +70,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 043 | [RAG Retriever (TF-IDF)](programmes/043-rag-retriever/) | AI/LLM / RAG |
 
+| 044 | [Prompt Template Engine](programmes/044-prompt-template/) | AI/LLM integration |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
