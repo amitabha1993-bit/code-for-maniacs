@@ -110,6 +110,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 063 | [063 Bank Reconciliation Matcher](programmes/063-bank-reconciliation/) | Finance automation |
 
+| 064 | [064 GSTR-2B Purchase Matcher](programmes/064-gstr2b-matcher/) | GST automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
