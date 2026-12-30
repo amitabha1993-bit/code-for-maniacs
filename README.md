@@ -152,3 +152,21 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 4. AI/LLM integration — structured outputs, RAG basics
 5. Machine learning with scikit-learn
 6. Testing and CI for every programme
+
+## More from Amitabha
+
+### ITAB BOQ Desk
+Engineer-checked Electrical BOQ / SLD in 48 hours for electrical
+contractors and MEP teams. Trial: up to 10 electrical sheets.
+Drawings are never used to train AI.
+👉 https://mithu-eosin.vercel.app/
+
+### Code for Maniacs — low-price offer
+Setup help ₹299 · small custom Python programme ₹499 ·
+electrical calculator / BOQ tool custom version ₹999.
+Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
+
+### Talentara (separate)
+A separate fashion-industry platform — models, makeup artists,
+photographers and fashion clients connect through Talentara.
+👉 https://fashnova-ten.vercel.app/
