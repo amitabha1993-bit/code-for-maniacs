@@ -66,6 +66,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 041 | [API Router (FastAPI-style)](programmes/041-api-router/) | Backend APIs / FastAPI |
 
+| 042 | [Async Task Queue](programmes/042-async-task-queue/) | Async Python / automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
