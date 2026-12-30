@@ -104,6 +104,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 060 | [Panel Load Balancing](programmes/060-panel-load-balancing/) | Electrical / panel |
 
+| 061 | [061 GST Invoice Generator](programmes/061-gst-invoice-generator/) | Business automation / invoice |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
