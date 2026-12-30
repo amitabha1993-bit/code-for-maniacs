@@ -96,6 +96,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 056 | [UPS Sizing](programmes/056-ups-sizing/) | Electrical / UPS |
 
+| 057 | [Lighting Lux Calculator](programmes/057-lux-calculator/) | Electrical / lighting |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
