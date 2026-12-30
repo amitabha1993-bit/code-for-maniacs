@@ -35,6 +35,7 @@ integration, automation, machine learning, and testing/CI.
 | 016 | [Linear Regression](programmes/016-linear-regression/) | Machine learning |
 | 017 | [KNN Classifier](programmes/017-knn-classifier/) | Machine learning |
 | 018 | [Task Scheduler](programmes/018-task-scheduler/) | Automation |
+| 019 | [API Rate Limiter](programmes/019-api-rate-limiter/) | Backend APIs |
 
 ## Roadmap (market-researched)
 
