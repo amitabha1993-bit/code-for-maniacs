@@ -24,6 +24,7 @@ integration, automation, machine learning, and testing/CI.
 | 005 | [Retry with Backoff](programmes/005-retry-backoff/) | APIs / reliability |
 | 006 | [Config Loader](programmes/006-config-loader/) | Backend / DevOps |
 | 007 | [Password Strength Checker](programmes/007-password-strength/) | Security |
+| 008 | [File Dedupe by Hash](programmes/008-file-dedupe/) | Automation |
 
 ## Roadmap (market-researched)
 
