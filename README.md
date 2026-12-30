@@ -108,6 +108,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 062 | [062 CSV / Excel Export Merger](programmes/062-csv-merger/) | Excel automation |
 
+| 063 | [063 Bank Reconciliation Matcher](programmes/063-bank-reconciliation/) | Finance automation |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
