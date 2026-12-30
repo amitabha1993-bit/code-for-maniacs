@@ -51,6 +51,7 @@ integration, automation, machine learning, and testing/CI.
 | 032 | [Electricity Bill](programmes/032-electricity-bill/) | Electrical / automation |
 | 033 | [Ohms Law](programmes/033-ohms-law/) | Electrical / automation |
 | 034 | [Voltage Drop](programmes/034-voltage-drop/) | Electrical / automation |
+| 035 | [Cable Size](programmes/035-cable-size/) | Electrical / automation |
 
 ## Roadmap (market-researched)
 
