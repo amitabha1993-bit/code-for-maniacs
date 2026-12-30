@@ -74,6 +74,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 045 | [SQL Query Builder](programmes/045-sql-query-builder/) | Data engineering / SQL |
 
+| 046 | [Data Quality Checker](programmes/046-data-quality-checker/) | Data engineering / ETL |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
