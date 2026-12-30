@@ -82,6 +82,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 049 | [JWT HS256 Token](programmes/049-jwt-hs256/) | Backend APIs / security |
 
+| 050 | [Circuit Breaker](programmes/050-circuit-breaker/) | APIs / reliability |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
