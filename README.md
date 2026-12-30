@@ -94,6 +94,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 055 | [DG Set Sizing](programmes/055-dg-sizing/) | Electrical / DG |
 
+| 056 | [UPS Sizing](programmes/056-ups-sizing/) | Electrical / UPS |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
