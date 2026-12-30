@@ -98,6 +98,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 057 | [Lighting Lux Calculator](programmes/057-lux-calculator/) | Electrical / lighting |
 
+| 058 | [MCB Selection](programmes/058-mcb-selection/) | Electrical / protection |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
