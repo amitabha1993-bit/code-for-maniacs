@@ -45,6 +45,7 @@ integration, automation, machine learning, and testing/CI.
 | 026 | [Currency Converter](programmes/026-currency-converter/) | Finance / automation |
 | 027 | [BMI Calculator](programmes/027-bmi-calculator/) | Finance / automation |
 | 028 | [Age Calculator](programmes/028-age-calculator/) | Finance / automation |
+| 029 | [Compound Interest](programmes/029-compound-interest/) | Finance / automation |
 
 ## Roadmap (market-researched)
 
