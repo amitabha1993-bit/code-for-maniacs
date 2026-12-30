@@ -118,6 +118,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 067 | [067 WhatsApp Follow-up Planner](programmes/067-followup-planner/) | Lead follow-up automation |
 
+| 068 | [068 Price Change Monitor](programmes/068-price-change-monitor/) | Price monitoring |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
