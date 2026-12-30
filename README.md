@@ -33,6 +33,7 @@ integration, automation, machine learning, and testing/CI.
 | 014 | [Word Frequency](programmes/014-word-frequency/) | NLP basics |
 | 015 | [Sentiment Scorer](programmes/015-sentiment-scorer/) | ML basics |
 | 016 | [Linear Regression](programmes/016-linear-regression/) | Machine learning |
+| 017 | [KNN Classifier](programmes/017-knn-classifier/) | Machine learning |
 
 ## Roadmap (market-researched)
 
