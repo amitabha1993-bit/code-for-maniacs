@@ -100,6 +100,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 058 | [MCB Selection](programmes/058-mcb-selection/) | Electrical / protection |
 
+| 059 | [Cable Tray Fill](programmes/059-cable-tray-fill/) | Electrical / cable tray |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
