@@ -21,6 +21,7 @@ integration, automation, machine learning, and testing/CI.
 | 002 | [SQLite ETL Loader](programmes/002-sqlite-etl-loader/) | Data engineering / ETL |
 | 003 | [JSON Schema Validator](programmes/003-json-schema-validator/) | APIs / validation |
 | 004 | [Log Parser](programmes/004-log-parser/) | Automation / observability |
+| 005 | [Retry with Backoff](programmes/005-retry-backoff/) | APIs / reliability |
 
 ## Roadmap (market-researched)
 
