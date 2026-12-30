@@ -78,6 +78,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 047 | [JSONL ETL Pipeline](programmes/047-jsonl-etl/) | Data engineering / ETL |
 
+| 048 | [Webhook Signature Verifier](programmes/048-webhook-verifier/) | APIs / security |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
