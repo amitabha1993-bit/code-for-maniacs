@@ -41,6 +41,7 @@ integration, automation, machine learning, and testing/CI.
 | 022 | [OTP Generator](programmes/022-otp-generator/) | Security |
 | 023 | [Expense Tracker](programmes/023-expense-tracker/) | Business automation |
 | 024 | [Weather Unit Converter](programmes/024-weather-unit-converter/) | APIs / data |
+| 025 | [Markdown Table Generator](programmes/025-markdown-table/) | Automation / docs |
 
 ## Roadmap (market-researched)
 
