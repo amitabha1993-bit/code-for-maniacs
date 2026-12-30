@@ -46,6 +46,7 @@ integration, automation, machine learning, and testing/CI.
 | 027 | [BMI Calculator](programmes/027-bmi-calculator/) | Finance / automation |
 | 028 | [Age Calculator](programmes/028-age-calculator/) | Finance / automation |
 | 029 | [Compound Interest](programmes/029-compound-interest/) | Finance / automation |
+| 030 | [Loan EMI Calculator](programmes/030-loan-emi/) | Finance / automation |
 
 ## Roadmap (market-researched)
 
