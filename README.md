@@ -112,6 +112,8 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 
 | 064 | [064 GSTR-2B Purchase Matcher](programmes/064-gstr2b-matcher/) | GST automation |
 
+| 065 | [065 Invoice Field Extractor](programmes/065-invoice-field-extractor/) | Document automation / OCR text |
+
 ## Roadmap (market-researched)
 
 1. Data ETL with CSV/SQL — cleaning, validation, pipelines
