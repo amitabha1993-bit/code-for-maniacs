@@ -2,7 +2,7 @@
 
 **1000 demanding Python programmes. One programme, one commit at a time.**
 
-**Progress: 80 / 1000 programmes done.**
+**Progress: 90 / 1000 programmes done.**
 
 ## How to use
 
@@ -178,3 +178,14 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 A separate fashion-industry platform — models, makeup artists,
 photographers and fashion clients connect through Talentara.
 👉 https://talentara-fashion.vercel.app/
+
+| 081 | [Cable Tray Sizing](programmes/081-cable-tray-sizing/) | Electrical / cable tray |
+| 082 | [Busbar Sizing](programmes/082-busbar-sizing/) | Electrical / panels |
+| 083 | [Lux Calculator](programmes/083-lux-calculator/) | Electrical / lighting |
+| 084 | [UPS Sizing](programmes/084-ups-sizing/) | Electrical / UPS |
+| 085 | [THD Checker](programmes/085-thd-checker/) | Electrical / power quality |
+| 086 | [Pump Power](programmes/086-pump-power/) | Electrical / motors |
+| 087 | [HVAC Tonnage](programmes/087-hvac-tonnage/) | Electrical / HVAC |
+| 088 | [BOQ Rate Analysis](programmes/088-boq-rate-analysis/) | Automation / BOQ |
+| 089 | [Phase Balancing](programmes/089-phase-balancing/) | Electrical / distribution |
+| 090 | [Tender Tracker](programmes/090-tender-tracker/) | Automation / tender |
