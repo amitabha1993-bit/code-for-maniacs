@@ -1,0 +1,22 @@
+# 303 Delayed Retry Job Queue
+
+Schedule jobs with exponential backoff; due jobs pop in time order.
+
+Skill in demand: API / web / DevOps / security. Original code, Python standard library only - no install needed, no network calls in tests, no real secrets (demo values only).
+
+## Run
+
+```bash
+cd programmes/303-delayed-retry-job-queue
+python3 -c "import delayed_retry_job_queue; help(delayed_retry_job_queue)"
+```
+
+## Test
+
+```bash
+python3 -m unittest test_delayed_retry_job_queue -v
+```
+
+## Low-price offer
+
+Kom dam e chere dilam - setup help ₹299, small custom Python programme ₹499, electrical calculator / BOQ tool custom version ₹999. Preview first, pay only when it works. See [OFFER.md](../../OFFER.md).
