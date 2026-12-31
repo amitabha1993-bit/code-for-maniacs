@@ -2,6 +2,14 @@
 
 **1000 demanding Python programmes. One programme, one commit at a time.**
 
+**Progress: 80 / 1000 programmes done.**
+
+## How to use
+
+1. Open any folder in `programmes/`
+2. Read its README
+3. Run: `python main.py` (Python 3.10+, no extra setup unless the README says so)
+
 Every programme here is chosen from market research — the Python skills
 employers actually ask for: FastAPI/async APIs, data ETL, AI/LLM
 integration, automation, machine learning, and testing/CI.
@@ -159,7 +167,7 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 Engineer-checked Electrical BOQ / SLD in 48 hours for electrical
 contractors and MEP teams. Trial: up to 10 electrical sheets.
 Drawings are never used to train AI.
-👉 https://mithu-eosin.vercel.app/
+👉 https://itab-boq-desk.vercel.app/
 
 ### Code for Maniacs — low-price offer
 Setup help ₹299 · small custom Python programme ₹499 ·
@@ -169,4 +177,4 @@ Preview first, pay only when it works. Details: [OFFER.md](OFFER.md)
 ### Talentara (separate)
 A separate fashion-industry platform — models, makeup artists,
 photographers and fashion clients connect through Talentara.
-👉 https://fashnova-ten.vercel.app/
+👉 https://talentara-fashion.vercel.app/
