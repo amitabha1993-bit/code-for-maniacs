@@ -1,0 +1,4 @@
+description,unit,rate_inr,copper_share,rate_card_date,source
+Point wiring concealed,point,850,0.35,2027-01-01,EXAMPLE - replace with your dealer rate
+1.5 sqmm Cu wire coil,m,42,0.65,2027-01-01,EXAMPLE - replace with your dealer rate
+DB 8-way with MCBs,nos,6500,0.10,2027-01-01,EXAMPLE - replace with your dealer rate
